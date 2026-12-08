@@ -1,0 +1,134 @@
+<!DOCTYPE html>
+<html lang="cs">
+<head>
+  <!-- Základní nastavení stránky -->
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Kateřina Hršelová — grafická designérka</title>
+  <meta name="description" content="Portfolio grafické designérky. Branding, typografie, ilustrace.">
+
+  <!-- Písma z Google Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,300..700;1,9..144,300..700&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+
+  <!-- Vzhled webu -->
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- Úvodní animace při načtení -->
+  <div class="loader" aria-hidden="true">
+    <span class="loader__text">Kateřina</span>
+  </div>
+
+  <!-- Vlastní kurzor (jen na počítači) -->
+  <div class="cursor" aria-hidden="true"><span class="cursor__label">Zobrazit</span></div>
+
+  <!-- Horní lišta s menu -->
+  <header class="nav">
+    <a href="#top" class="nav__logo">K.H.</a>
+    <nav class="nav__links">
+      <a href="#prace">Práce</a>
+      <a href="#o-mne">O mně</a>
+      <a href="#kontakt">Kontakt</a>
+    </nav>
+  </header>
+
+  <main id="top">
+
+    <!-- ÚVOD: velký nadpis -->
+    <section class="hero">
+      <p class="hero__eyebrow reveal">Grafická designérka · Česko</p>
+      <h1 class="hero__title">
+        <span class="line"><span>Tvořím</span></span>
+        <span class="line"><span><em>vizuální</em> identity</span></span>
+        <span class="line"><span>s charakterem.</span></span>
+      </h1>
+      <div class="hero__bottom reveal">
+        <p>Branding · Typografie · Ilustrace · Print</p>
+        <a href="#prace" class="btn magnetic">Moje práce ↓</a>
+      </div>
+      <!-- Barevné "bubliny" v pozadí -->
+      <div class="blob blob--1" aria-hidden="true"></div>
+      <div class="blob blob--2" aria-hidden="true"></div>
+    </section>
+
+    <!-- Běžící pás textu -->
+    <div class="marquee" aria-hidden="true">
+      <div class="marquee__track">
+        <span>Branding ✦ Logo ✦ Typografie ✦ Plakáty ✦ Ilustrace ✦ Obaly ✦ </span>
+        <span>Branding ✦ Logo ✦ Typografie ✦ Plakáty ✦ Ilustrace ✦ Obaly ✦ </span>
+      </div>
+    </div>
+
+    <!-- PRÁCE: mřížka projektů.
+         Obrázek vyměníte tak, že místo <div class="card__img ..."> dáte
+         <img class="card__img" src="images/nazev.jpg" alt="Popis"> -->
+    <section class="work" id="prace">
+      <h2 class="section-title reveal">Vybrané práce <sup>(06)</sup></h2>
+
+      <div class="grid">
+        <a href="#" class="card reveal" data-cursor>
+          <div class="card__media"><div class="card__img ph ph--1"></div></div>
+          <div class="card__info"><h3>Název projektu</h3><span>Branding · 2026</span></div>
+        </a>
+        <a href="#" class="card card--tall reveal" data-cursor>
+          <div class="card__media"><div class="card__img ph ph--2"></div></div>
+          <div class="card__info"><h3>Plakát pro festival</h3><span>Print · 2026</span></div>
+        </a>
+        <a href="#" class="card reveal" data-cursor>
+          <div class="card__media"><div class="card__img ph ph--3"></div></div>
+          <div class="card__info"><h3>Obal alba</h3><span>Ilustrace · 2025</span></div>
+        </a>
+        <a href="#" class="card card--tall reveal" data-cursor>
+          <div class="card__media"><div class="card__img ph ph--4"></div></div>
+          <div class="card__info"><h3>Identita kavárny</h3><span>Branding · 2025</span></div>
+        </a>
+        <a href="#" class="card reveal" data-cursor>
+          <div class="card__media"><div class="card__img ph ph--5"></div></div>
+          <div class="card__info"><h3>Vlastní písmo</h3><span>Typografie · 2025</span></div>
+        </a>
+        <a href="#" class="card reveal" data-cursor>
+          <div class="card__media"><div class="card__img ph ph--6"></div></div>
+          <div class="card__info"><h3>Kniha / editorial</h3><span>Sazba · 2024</span></div>
+        </a>
+      </div>
+    </section>
+
+    <!-- O MNĚ -->
+    <section class="about" id="o-mne">
+      <h2 class="section-title reveal">O mně</h2>
+      <div class="about__grid">
+        <div class="about__photo reveal" aria-label="Místo pro vaši fotku"></div>
+        <div class="about__text">
+          <p class="about__lead reveal">Jsem grafická designérka, která miluje odvážné barvy, čistou typografii a nápady, které si lidé zapamatují.</p>
+          <p class="reveal">Sem napište pár vět o sobě: kde jste studovala, s kým jste spolupracovala a co vás na designu nejvíc baví. Tento text je jen ukázka.</p>
+          <ul class="skills reveal">
+            <li>Adobe Illustrator</li><li>Photoshop</li><li>InDesign</li><li>Figma</li><li>Procreate</li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <!-- KONTAKT -->
+    <section class="contact" id="kontakt">
+      <p class="reveal">Máte projekt? Napište mi.</p>
+      <a href="mailto:vas@email.cz" class="contact__mail magnetic reveal">vas@email.cz</a>
+      <div class="contact__social reveal">
+        <a href="#">Instagram</a>
+        <a href="#">Behance</a>
+        <a href="#">LinkedIn</a>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <span>© <span id="year"></span> Kateřina Hršelová</span>
+    <a href="#top">Nahoru ↑</a>
+  </footer>
+
+  <!-- Animace a interakce -->
+  <script src="script.js"></script>
+</body>
+</html>
